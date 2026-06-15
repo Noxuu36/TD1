@@ -1,0 +1,110 @@
+/* ============================================= */
+/* Réinitialisation et styles de base pour le body */
+/* ============================================= */
+body {
+    width: 100%; /* La largeur du body prend 100% de la fenêtre */
+    margin: 0; /* Supprime les marges par défaut du navigateur */
+    padding: 0; /* Supprime les espacements internes par défaut */
+    font-family: Arial, sans-serif; /* Police de caractères utilisée pour tout le texte */
+    background-color: rgb(255, 255, 255); /* Couleur de fond gris clair pour la page */
+    padding: 10%; /* Espacement interne de 5% à gauche et à droite (pour centrer le contenu) */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur totale de l'élément */
+}
+
+/* ============================================= */
+/* Style pour l'en-tête (header)                */
+/* ============================================= */
+header {
+    position: fixed ;
+    top: 0;
+    right:0;         /* Aligne le header à droite de la fenêtre */
+    left:0;
+    width: 100%;      /* Largeur à 100% de la fenêtre */
+    background-color: rgb(164, 162, 162);
+    box-shadow: 0 0 10px black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10px;  /* Supprime le padding latéral (5%) et garde seulement le padding vertical */
+    box-sizing: border-box;
+}
+
+
+header img {
+    height: 50px; /* Définit la hauteur du logo */
+}
+
+nav a {
+    color:  rgb(104, 147, 227); /* Couleur du texte des liens en blanc */
+    text-decoration: none; /* Supprime le soulignement des liens */
+    margin-left: 20px; /* Espacement entre chaque lien */
+    font-weight: bold; /* Texte en gras pour les liens */
+    padding-top: 100px;
+}
+
+/* ============================================= */
+/* Style pour le contenu principal de la page   */
+/* ============================================= */
+
+
+h2 {
+    color: rgb(124, 165, 240); /* Couleur bleue pour les titres */
+    border-bottom: solid 2px rgb(124, 165, 240); /* Ligne bleue sous le titre */
+    padding-bottom: 5px; /* Espacement entre le texte et la ligne */
+}
+
+strong {
+    color: rgb(104, 147, 227); /* Couleur bleue pour les éléments en gras */
+}
+
+/* ============================================= */
+/* Style pour la vidéo                           */
+/* ============================================= */
+video {
+    display: block; /* Affiche la vidéo comme un bloc (pour centrage) */
+    margin: 50px auto; /* Centre la vidéo horizontalement avec une marge de 20px en haut et en bas */
+    border-radius: 5px; /* Coins arrondis pour la vidéo */
+    max-width: 100%; /* La vidéo ne dépasse pas la largeur de son conteneur */
+}
+
+/* ============================================= */
+/* Style pour la section "Actus" (articles)      */
+/* ============================================= */
+.container {
+    display: flex; /* Utilise Flexbox pour organiser les articles en ligne */
+    gap: 20px; /* Espacement de 20px entre chaque article */
+    justify-content: space-between; /* Répartit l'espace entre les articles */
+    flex-wrap: wrap; /* Permet aux articles de passer à la ligne si nécessaire */
+    margin-bottom: 20px; /* Marge en bas pour espacer la section suivante */
+}
+
+.container article {
+    flex: 1; /* Chaque article prend une part égale de l'espace disponible */
+    min-width: 250px; /* Largeur minimale pour éviter que les articles ne deviennent trop étroits */
+    max-width: 30%; /* Largeur maximale pour limiter la taille des articles */
+    background-color: white; /* Fond blanc pour les articles */
+    border-radius: 5px; /* Coins arrondis pour les articles */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Ombre légère pour un effet de profondeur */
+    padding: 20px; /* Espacement interne pour le contenu des articles */
+    box-sizing: border-box; /* Inclut le padding dans la largeur totale */
+}
+
+.container article img {
+    display: block; /* Affiche les images comme des blocs (pour centrage) */
+    margin: 0 auto 10px; /* Centre les images horizontalement avec une marge en bas */
+    max-width: 100%; /* Les images ne dépassent pas la largeur de leur conteneur */
+    border-radius: 5px; /* Coins arrondis pour les images */
+}
+
+/* ============================================= */
+/* Style pour le pied de page (footer)           */
+/* ============================================= */
+footer {
+    background-color: rgb(32, 32, 32); /* Fond noir foncé pour le footer */
+    color: white; /* Texte en blanc */
+    text-align: center; /* Centre le texte horizontalement */
+    padding: 10px; /* Espacement interne pour le contenu */
+    left:0;
+    right:0;
+    border-radius: 10px; /* Coins arrondis pour le footer */
+}
+
